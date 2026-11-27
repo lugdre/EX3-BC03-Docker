@@ -51,6 +51,11 @@
       <artifactId>postgresql</artifactId>
       <scope>runtime</scope>
     </dependency>
+    <dependency>
+      <groupId>org.springdoc</groupId>
+      <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+      <version>3.2.1</version>
+    </dependency>
     <!-- profil h2 : lancer l'API sans base installée (tests de contexte, Kubernetes à l'Exo.3) -->
     <dependency>
       <groupId>com.h2database</groupId>

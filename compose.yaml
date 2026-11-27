@@ -16,10 +16,9 @@ services:
     build: .
     ports: ["8080:8080"]
     environment:
-      # TODO : DB_URL, DB_USER et DB_PASSWORD (voir src/main/resources/application.properties)
-      #        Attention : dans compose, la base s'appelle db, pas localhost.
-      DB_URL: jdbc:postgresql://TODO:5432/fablab
-      DB_USER: TODO
-      DB_PASSWORD: TODO
-    # TODO : ne démarrer l'API qu'une fois la base prête
-    #        depends_on, avec condition: service_healthy
+      DB_URL: jdbc:postgresql://db:5432/fablab
+      DB_USER: fablab
+      DB_PASSWORD: fablab
+    depends_on:
+      db: { condition: service_healthy }
+
