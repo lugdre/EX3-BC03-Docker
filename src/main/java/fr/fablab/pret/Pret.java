@@ -12,6 +12,7 @@ import static java.time.temporal.ChronoUnit.DAYS;
 
 @Entity
 public class Pret {
+    // bonjour
 
     public static final int DUREE_MAX_JOURS = 14;
     public static final int PROLONGATION_MAX_JOURS = 7;
